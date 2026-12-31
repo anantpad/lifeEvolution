@@ -1,0 +1,102 @@
+# Contents
+
+## Evolutionary Dates
+- Life: at least about 3.8 billion years ago.
+- Animals: roughly 665 million years ago.
+- Vertebrates/fish-like forms: about 505 million years ago.
+- Tetrapods: about 395 million years ago, with forms such as Tiktaalik around 375 million years ago.
+- Amniotes, the lineage leading to reptiles, birds and mammals: about 340-320 million years ago.
+- Mammals: about 220 million years ago.
+- Primates: about 66 million years ago.
+- Genus Homo: about 2.8 million years ago.
+- Homo sapiens: about 300,000 years ago.
+
+## Dashavatara
+1. Matsya, the fish — Satya Yuga.  
+    Vertebrate life begins in water; fish-like vertebrates appear roughly 505 million years ago.
+    Life itself began billions of years earlier as single cells; fish were not the first living beings.
+2. Kurma, the tortoise — Satya Yuga.   
+    A creature of the boundary between water and land. 
+    Four-limbed tetrapods emerged around 395–375 million years ago. 
+    Yet a tortoise is a reptile, not an amphibian, and turtles themselves appear much later.
+    A tortoise is a reptile, not an amphibian. 
+    Turtles appear much later than the first tetrapods, around 220 million years ago.
+3. Varaha, the boar — Satya Yuga.   
+    Life firmly established on land, now in mammalian form. Mammals arose about 220 million years ago. 
+    But the sequence skips the immense age of reptiles and dinosaurs.
+    The sequence skips the long reign of reptiles and dinosaurs. 
+    A boar is a highly derived mammal, not an early land animal.
+4. Narasimha, the man-lion — Satya Yuga.   
+    Animal power and human intention joined in one threshold form. 
+    Biologically, there was no half-lion ancestor; lions and humans are distant mammalian cousins.
+    There was no half-lion human ancestor.
+    Lions and humans are distant mammalian cousins, not stages of one another.
+5. Vamana, the dwarf — Treta Yuga.  
+    The small human form. Our genus Homo appears about 2.8 million years ago, while Homo sapiens is only about 300,000 years old.
+    Vamana is fully human and divine, not an australopithecine or early Homo.
+6. Parashurama — Treta Yuga.  
+    The human with a weapon: tool, force and mastery over nature.
+    Stone tools are millions of years older than agriculture, kingship or the social world of the story.
+7. Rama — Treta Yuga.   
+    Human power brought under law and dharma.
+    This is cultural evolution, not biological evolution.
+8. Krishna — Dvapara Yuga.  
+    Reflection, strategy and wisdom within moral complexity.
+    Again, the change is in consciousness and society, not anatomy.
+9. Buddha — Kali Yuga.  
+    Compassion and release from craving. 
+    Some Dashavatara lists replace Buddha with Balarama, weakening any fixed evolutionary ladder.
+10. Kalki — end of Kali Yuga.  
+    Judgement, destruction of adharma and renewal.
+    Evolution has no prophesied final human form; it remains open-ended and branching.
+
+## Yuga Lengths
+One Mahayuga:  a great cycle, into four yugas in the ratio 4:3:2:1
+1. Satya Yuga — 1,728,000 years. The age of truth, dharma standing on all four legs.
+2. Treta Yuga — 1,296,000 years. Rama's age; dharma on three legs.
+3. Dvapara Yuga — 864,000 years. Krishna's age, ending with the Mahabharata war; dharma on two legs.
+4. Kali Yuga — 432,000 years. Our age; dharma on one leg.  
+Together 1 MahaYuga is of 4,320,000 years
+
+A day of Brahma is 8.64 billion years, nearly twice the age of Earth  
+1000 MahaYuga = 1 day of Brahma  
+
+<style>
+.mermaid line {
+  display: none;
+}
+</style>
+```{mermaid}
+timeline
+    title Story of becooming human
+    Satya Yuga  : 4,320,000 years ago 
+                : Australopithecus walking upright in Africa, Lucy's kin, no fire, no language we know of
+    Treta Yuga  : 2,592,000 years ago 
+                : the first Homo species, the first stone tools, the dawn of the Ice Ages.
+    Dvapara Yuga    : 1,296,000 years ago 
+                    : the age of Homo erectus, fire-keepers and the first hominins to leave Africa
+    Kali Yuga   : 432,000 years ago 
+                : before our own species. Homo sapiens emerges in Africa roughly 300,000 years ago; Neanderthals are hunting in Europe.
+```
+## The Sun and the Milky Way on the yuga clock
+- Our Sun is about 4.6 billion years old — roughly 1,065 mahayugas, or just over one full day of Brahma. 
+- The Milky Way is far older, about 13.6 billion years, close to the age of the universe itself at 13.8 billion — that is about 3,148 mahayugas, a little over three days of Brahma.
+- One orbit of the Sun around the galactic centre, a galactic year, takes about 230 million years, or 53 mahayugas; the Sun has made about twenty such orbits in its life
+- The Sun has perhaps five billion years of steady shining left — another 1,157 mahayugas — before it swells into a red giant.
+
+## Beyond our Milky Way
+- Light travels one light-year per year, so anything farther than 432,000 light-years away is showing us light that left it more than one Kali Yuga ago.  
+- That is not far at all, cosmically. The Andromeda Galaxy, our nearest large neighbour, is about 2.5 million light-years away — the light entering your eye tonight left Andromeda about 5.8 Kali Yugas ago, more than half a mahayuga, when Homo erectus was learning fire.  
+Look at it through binoculars on a dark night and you are literally seeing into Dvapara-and-beyond, on the thought-experiment clock we built.
+- Go further and it deepens. The great Virgo Cluster of galaxies is some 53 million light-years away — its light left when early primates were in the trees, about twelve mahayugas ago.  
+- The most distant galaxies telescopes now see sent their light over 13 billion years ago, some 3,000 mahayugas back, when the universe was young and no Earth, no Sun, no Milky Way as we know it existed
+
+The stars of the Saptarishis themselves are a few dozen to a few hundred light-years away — recent light, this Kali Yuga. But the faint smudge of Andromeda is a message from before our species existed. The rishis built a clock of millions and billions of years without telescopes; it turns out the sky actually runs on that clock.
+```{mermaid}
+flowchart LR
+    A["<b>Earth Forms</b><br>~4.54 billion yrs ago<br><i>(~1,051 mahayugas back)</i>"] --> B["<b>First Single-Celled Life</b><br>~3.8 billion yrs ago<br><i>(~880 mahayugas back)</i><br>Dominates most of Earth's story"]
+    B --> C["<b>Complex & Multicellular Life</b><br>The long middle<br><i>(Hundreds of mahayugas)</i>"]
+    C --> D["<b>Dinosaurs Appear</b><br>~240 million yrs ago<br><i>(~56 mahayugas back)</i>"]
+    D --> E["<b>Dinosaurs Vanish</b><br>~66 million yrs ago<br><i>(~15 mahayugas back)</i><br>Mammals, primates & humans follow"]
+    E --> F["<b>Modern Humans (Us)</b><br>~300,000 yrs ago<br><i>(< 0.1 mahayuga)</i>"]
+```
