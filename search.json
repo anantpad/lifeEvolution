@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Evolution of Life",
     "section": "",
-    "text": "Preface\nThis is a Quarto book.\nTo learn more about Quarto books visit https://quarto.org/docs/books.",
+    "text": "Preface\nThis is a Quarto book.\nTo learn more about Quarto books visit https://quarto.org/docs/books.\nI have attempted to draw a correlation between the mahayuga timelines, the galaxies, solar systems, and human evolution in backdrop of Dashavatara.",
     "crumbs": [
       "Preface"
     ]
@@ -14,7 +14,7 @@
     "href": "intro.html",
     "title": "1  Introduction",
     "section": "",
-    "text": "This is a book created from markdown and executable code.\nSee Knuth (1984) for additional discussion of literate programming.\n\n\n\n\nKnuth, Donald E. 1984. “Literate Programming.” Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "text": "This is a book created from markdown and executable code.\nAcross the vast expanse of the cosmos, countless galaxies swirl around blazing stars like our Sun, anchoring intricate solar systems that evolve over billions of years. Remarkably, these immense astronomical timescales echo the ancient Hindu concept of the Mahayuga, a grand cosmic cycle measuring millions of earthly years through recurring ages of creation, preservation, and renewal. Within this rhythmic unfolding of cosmic time, the Dashavatara—the ten earthly incarnations of Vishnu—represents the divine guiding force that restores balance and mirrors the progressive evolution of life across the ages.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
     ]
@@ -87,16 +87,6 @@
     "text": "In summary, this book has no content whatsoever.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Summary</span>"
-    ]
-  },
-  {
-    "objectID": "references.html",
-    "href": "references.html",
-    "title": "References",
-    "section": "",
-    "text": "Knuth, Donald E. 1984. “Literate Programming.” Comput.\nJ. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
-    "crumbs": [
-      "References"
     ]
   }
 ]
