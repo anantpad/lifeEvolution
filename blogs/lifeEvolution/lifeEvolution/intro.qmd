@@ -6,7 +6,6 @@ Across the vast expanse of the cosmos, countless galaxies swirl around blazing s
 Remarkably, these immense astronomical timescales echo the ancient Hindu concept of the Mahayuga, a grand cosmic cycle measuring millions of earthly years through recurring ages of creation, preservation, and renewal. 
 Within this rhythmic unfolding of cosmic time, the Dashavatara—the ten earthly incarnations of Vishnu—represents the divine guiding force that restores balance and mirrors the progressive evolution of life across the ages.
 
-![Cyclical Lifecycle of Brahma](Kalpa.drawio.svg){fig-align="center" width="80%"}
 
 Time is infinite 
 ```{mermaid}
