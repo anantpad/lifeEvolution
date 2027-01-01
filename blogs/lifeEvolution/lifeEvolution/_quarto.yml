@@ -8,6 +8,7 @@ book:
   chapters:
     - index.qmd
     - intro.qmd
+    - manvantara.qmd
     - content.qmd
     - summary.qmd
     - references.qmd
@@ -24,6 +25,8 @@ bibliography: references.bib
 
 format:
   html:
+    mermaid:
+      theme: default
     theme:
       - cosmo
       - brand

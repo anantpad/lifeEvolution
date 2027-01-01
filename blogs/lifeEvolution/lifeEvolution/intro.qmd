@@ -5,3 +5,49 @@ This is a book created from markdown and executable code.
 Across the vast expanse of the cosmos, countless galaxies swirl around blazing stars like our Sun, anchoring intricate solar systems that evolve over billions of years. 
 Remarkably, these immense astronomical timescales echo the ancient Hindu concept of the Mahayuga, a grand cosmic cycle measuring millions of earthly years through recurring ages of creation, preservation, and renewal. 
 Within this rhythmic unfolding of cosmic time, the Dashavatara—the ten earthly incarnations of Vishnu—represents the divine guiding force that restores balance and mirrors the progressive evolution of life across the ages.
+
+![Cyclical Lifecycle of Brahma](Kalpa.drawio.svg){fig-align="center" width="80%"}
+
+Time is infinite 
+```{mermaid}
+%%| fig-align: center
+flowchart LR
+    classDef active fill:#fef3c7,stroke:#d97706,stroke-width:2.5px,color:#78350f
+    classDef dissolution fill:#fef2f2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d
+    classDef dormant fill:#0f172a,stroke:#475569,stroke-width:2px,color:#f8fafc
+    classDef renewal fill:#eff6ff,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+
+    subgraph Left [" "]
+        direction TB
+        A["<b>1. 100 Years of Brahma (Maha-Kalpa)</b><br/>311.04 Trillion Human Years<br/>36,000 Days & Nights<br/><i>(We are here: Start of Year 51)</i>"]
+        D["<b>4. Re-Creation & New Brahma</b><br/>Prakriti awakens; a New Brahma<br/>is born for the next cycle"]
+        D -- "Next Cycle" --> A
+    end
+
+    subgraph Right [" "]
+        direction TB
+        B["<b>2. Prakritika Pralaya</b><br/>Total Elemental Dissolution<br/>All 14 Lokas fold back into<br/>unmanifest Prakriti"]
+        C["<b>3. Dormant State (Maha-Pralaya)</b><br/>311.04 Trillion Human Years<br/>Universe rests in silent<br/>seed state within Vishnu"]
+        B -- "Cosmic Night" --> C
+    end
+
+    A -- "Year 100 Ends" --> B
+    C -- "Silence Ends" --> D
+
+    style Left fill:none,stroke:none
+    style Right fill:none,stroke:none
+
+    class A active
+    class B dissolution
+    class C dormant
+    class D renewal
+```
+
+
+one Brahma's 100-year lifespan (Maha Kalpa) is finite
+Maha-Kalpa ends
+311.04 trillion years
+
+dormant state (Maha-Pralaya) for another 311.04 trillion years - equal to Brahma's entire lifespan
+
+a new Brahma is born, and a brand-new 311.04-trillion-year cycle begins

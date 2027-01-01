@@ -1,0 +1,63 @@
+# Manvantara
+```{mermaid}
+flowchart LR
+    %% Styling for presentation contrast
+    classDef past fill:#f1f5f9,stroke:#64748b,stroke-width:1.5px,color:#0f172a
+    classDef current fill:#fef3c7,stroke:#d97706,stroke-width:3px,color:#78350f,font-weight:bold
+    classDef future fill:#eff6ff,stroke:#3b82f6,stroke-width:1.5px,color:#1e3a8a
+    classDef kalpa fill:#0f172a,stroke:#0f172a,color:#ffffff,font-weight:bold
+    classDef yuga fill:#fffbeb,stroke:#b45309,stroke-width:1.5px,color:#451a03
+    classDef yugaNow fill:#fde68a,stroke:#b45309,stroke-width:2.5px,color:#451a03,font-weight:bold
+
+    Start(["<b>Start of Kalpa</b><br/>1.97B yrs ago"]) --> PastGroup
+
+    subgraph PastGroup ["<b>Past Manvantaras (1–6)</b> · Completed"]
+        direction TB
+        M1["<b>1. Svayambhuva</b><br/>1.97B – 1.66B yrs ago"]
+        M2["<b>2. Svarochisha</b><br/>1.66B – 1.36B yrs ago"]
+        M3["<b>3. Uttama</b><br/>1.35B – 1.05B yrs ago"]
+        M4["<b>4. Tamasa</b><br/>1.05B – 739M yrs ago"]
+        M5["<b>5. Raivata</b><br/>737M – 431M yrs ago"]
+        M6["<b>6. Chakshusha</b><br/>429M – 122M yrs ago"]
+    end
+
+    PastGroup --> CurrentGroup
+
+    subgraph CurrentGroup ["<b>Current Era (7) & Zoom-In</b>"]
+        direction TB
+        M7["<b>7. Vaivasvata Manvantara</b><br/>120.5M yrs ago – 186.2M yrs ahead<br/><i>(28th of 71 Mahayugas)</i>"]
+        
+        M7 -. "Zoom: 28th Mahayuga (4.32M yrs)" .-> YugaGroup
+
+        subgraph YugaGroup ["<b>The 4 Yugas of the 28th Mahayuga</b>"]
+            direction TB
+            Y1["<b>Satya Yuga</b> (1.728M yrs)<br/>3.89M – 2.16M yrs ago"]
+            Y2["<b>Treta Yuga</b> (1.296M yrs)<br/>2.16M yrs – 869K yrs ago"]
+            Y3["<b>Dvapara Yuga</b> (864K yrs)<br/>869K yrs – 5,127 yrs ago"]
+            Y4["<b>Kali Yuga</b> (432K yrs) · <i>NOW</i><br/>5,127 yrs ago – 426,873 yrs ahead"]
+        end
+    end
+
+    CurrentGroup --> FutureGroup
+
+    subgraph FutureGroup ["<b>Future Manvantaras (8–14)</b> · Remaining"]
+        direction TB
+        M8["<b>8. Savarni</b><br/>187.9M – 494.6M yrs ahead"]
+        M9["<b>9. Daksha-Savarni</b><br/>496.4M – 803.1M yrs ahead"]
+        M10["<b>10. Brahma-Savarni</b><br/>804.8M – 1.11B yrs ahead"]
+        M11["<b>11. Dharma-Savarni</b><br/>1.11B – 1.42B yrs ahead"]
+        M12["<b>12. Rudra-Savarni</b><br/>1.42B – 1.73B yrs ahead"]
+        M13["<b>13. Deva-Savarni</b><br/>1.73B – 2.04B yrs ahead"]
+        M14["<b>14. Indra-Savarni</b><br/>2.04B – 2.35B yrs ahead"]
+    end
+
+    FutureGroup --> End(["<b>End of Kalpa (Pralaya)</b><br/>2.35B yrs ahead"])
+
+    %% Apply styles
+    class Start,End kalpa
+    class M1,M2,M3,M4,M5,M6 past
+    class M7 current
+    class M8,M9,M10,M11,M12,M13,M14 future
+    class Y1,Y2,Y3 yuga
+    class Y4 yugaNow
+```

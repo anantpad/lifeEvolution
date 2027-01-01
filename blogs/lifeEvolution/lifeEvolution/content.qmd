@@ -66,18 +66,75 @@ A day of Brahma is 8.64 billion years, nearly twice the age of Earth
   display: none;
 }
 </style>
+
 ```{mermaid}
 timeline
-    title Story of becooming human
-    Satya Yuga  : 4,320,000 years ago 
-                : Australopithecus walking upright in Africa, Lucy's kin, no fire, no language we know of
-    Treta Yuga  : 2,592,000 years ago 
-                : the first Homo species, the first stone tools, the dawn of the Ice Ages.
-    Dvapara Yuga    : 1,296,000 years ago 
-                    : the age of Homo erectus, fire-keepers and the first hominins to leave Africa
-    Kali Yuga   : 432,000 years ago 
-                : before our own species. Homo sapiens emerges in Africa roughly 300,000 years ago; Neanderthals are hunting in Europe.
+    title Story of Becoming (Macro Scale)
+    section Deep Time
+        3000 Maha Yuga (~12.96B Yrs Ago) : Early Universe & Star Formation
+        1000 Maha Yuga (~4.32B Yrs Ago) : Earth Forms & Early Oceans
+    section Puranic Cycles
+        24th Maha Yuga (~21.17M - 16.85M Yrs Ago) : Treta Yuga (Ramayana Era)
+        28th Maha Yuga (Last ~3.89M Yrs) : Current Cycle (Human Evolution & Mahabharata)
 ```
+
+
+```{mermaid}
+timeline
+    title Current 28th Maha Yuga
+    section 1 Maha Yuga (4.32M ya)
+        Satya (~3.89M - 2.16M Yrs Ago) : Australopithecus walking upright in Africa (Lucy's kin) : No fire or language known
+        Treta (~2.16M - 869k Yrs Ago) : First Homo species, stone tools : Dawn of the Ice Ages
+        Dvapara (~869k - 5,127 Yrs Ago) : Homo erectus, fire-keepers & first migration out of Africa : End of Era — Mahabharata
+        Kali (5,127 Yrs Ago - Present) : Neanderthals in Europe; Homo sapiens emerges (~300K ya)
+```
+
+
+```{mermaid}
+timeline
+    title Story of Life — Proportional Yuga Cycles
+    section 3000 Maha Yuga (12.96B ya)
+        Satya (12.96B ya) : Universe begins (~13.8B ya) & Milky Way forms (~13.6B ya)
+        Treta (7.78B ya) : Galaxies mature & heavy elements forge in early stars
+        Dvapara (3.89B ya) : Earth cools & earliest single-celled life emerges (~3.8B ya)
+        Kali (1.30B ya) : Early multicellular eukaryotes & complex cellular life diversify
+    section 1000 Maha Yuga (4.32B ya)
+        Satya (4.32B ya) : Sun & Earth form (~4.6B ya); oceans condense
+        Treta (2.59B ya) : Photosynthesis evolves; Great Oxidation Event (~2.4B ya)
+        Dvapara (1.30B ya) : Complex eukaryotic cells & sexual reproduction emerge
+        Kali (432M ya) : Explosion of complex marine life; plants & arthropods colonize land
+    section 150 Maha Yuga (648M ya)
+        Satya (648M ya) : First animals (~665M ya); sponges & Ediacaran fauna
+        Treta (389M ya) : First four-limbed tetrapods crawl onto land (~395M ya)
+        Dvapara (194M ya) : Dinosaurs dominate land; earliest true mammals appear (~220M ya)
+        Kali (64.8M ya) : Asteroid ends dinosaur era (~66M ya); primates & mammals radiate
+    section 120 Maha Yuga (518M ya)
+        Satya (518M ya) : Earliest jawless fish-like vertebrates (~505M ya)
+        Treta (311M ya) : Early reptiles & amniotes spread across Pangea
+        Dvapara (156M ya) : Jurassic giants & earliest feathered birds (Archaeopteryx)
+        Kali (51.8M ya) : Eocene warming; early primates, whales & modern mammal orders thrive
+    section 91 Maha Yuga (393M ya)
+        Satya (393M ya) : First tetrapods (~395M ya) & Tiktaalik (~375M ya)
+        Treta (236M ya) : Post-Permian recovery; earliest dinosaurs & mammal ancestors
+        Dvapara (118M ya) : Flowering plants (angiosperms) & pollinating insects co-evolve
+        Kali (39.3M ya) : Early anthropoid primates (monkey & ape ancestors) emerge
+    section 75 Maha Yuga (324M ya)
+        Satya (324M ya) : Amniotes evolve waterproof egg (~340–320M ya)
+        Treta (194M ya) : Early Jurassic dinosaurs & early mammaliforms diversify
+        Dvapara (97.2M ya) : Cretaceous peak; placental & marsupial mammals split
+        Kali (32.4M ya) : Oligocene cooling; grasslands expand & early apes appear
+    section 50 Maha Yuga (216M ya)
+        Satya (216M ya) : First mammals (~220M ya); small nocturnal insectivores
+        Treta (130M ya) : Early Cretaceous; feathered dinosaurs & first flowering plants
+        Dvapara (64.8M ya) : Dinosaurs go extinct (~66M ya); primates emerge
+        Kali (21.6M ya) : Miocene epoch; great apes diverge from lesser apes
+    section 15 Maha Yuga (64.8M ya)
+        Satya (64.8M ya) : Primates emerge (~66M ya) after asteroid impact
+        Treta (38.9M ya) : Anthropoid primates diversify in tropical forests
+        Dvapara (19.4M ya) : Early hominoids (apes) spread across Africa & Eurasia
+        Kali (6.48M ya) : Hominin lineage splits from chimpanzees (~7–6M ya)
+```
+
 ## The Sun and the Milky Way on the yuga clock
 - Our Sun is about 4.6 billion years old — roughly 1,065 mahayugas, or just over one full day of Brahma. 
 - The Milky Way is far older, about 13.6 billion years, close to the age of the universe itself at 13.8 billion — that is about 3,148 mahayugas, a little over three days of Brahma.
@@ -92,11 +149,3 @@ Look at it through binoculars on a dark night and you are literally seeing into 
 - The most distant galaxies telescopes now see sent their light over 13 billion years ago, some 3,000 mahayugas back, when the universe was young and no Earth, no Sun, no Milky Way as we know it existed
 
 The stars of the Saptarishis themselves are a few dozen to a few hundred light-years away — recent light, this Kali Yuga. But the faint smudge of Andromeda is a message from before our species existed. The rishis built a clock of millions and billions of years without telescopes; it turns out the sky actually runs on that clock.
-```{mermaid}
-flowchart LR
-    A["<b>Earth Forms</b><br>~4.54 billion yrs ago<br><i>(~1,051 mahayugas back)</i>"] --> B["<b>First Single-Celled Life</b><br>~3.8 billion yrs ago<br><i>(~880 mahayugas back)</i><br>Dominates most of Earth's story"]
-    B --> C["<b>Complex & Multicellular Life</b><br>The long middle<br><i>(Hundreds of mahayugas)</i>"]
-    C --> D["<b>Dinosaurs Appear</b><br>~240 million yrs ago<br><i>(~56 mahayugas back)</i>"]
-    D --> E["<b>Dinosaurs Vanish</b><br>~66 million yrs ago<br><i>(~15 mahayugas back)</i><br>Mammals, primates & humans follow"]
-    E --> F["<b>Modern Humans (Us)</b><br>~300,000 yrs ago<br><i>(< 0.1 mahayuga)</i>"]
-```
